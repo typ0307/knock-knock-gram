@@ -1,0 +1,31 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ===== 가상환경 (uv) =====
+.venv/
+venv/
+
+# ===== 환경변수 / 시크릿 (절대 커밋 금지) =====
+.env
+.env.*
+!.env.example
+
+# ===== 로그 =====
+*.log
+
+# ===== uv.lock 은 의도적으로 커밋 대상 (제외하지 않음) =====
+
+# ===== OS / 편집기 =====
+.DS_Store
+.idea/
+.vscode/
+
+# ===== 캐시 =====
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/

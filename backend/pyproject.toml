@@ -1,0 +1,17 @@
+[project]
+name = "knock-knock-gram"
+version = "0.1.0"
+description = "인스타그램 특정 계정의 새 게시물/스토리 감지 및 텔레그램·디스코드 알림"
+requires-python = ">=3.11"
+dependencies = [
+    "supabase",
+    "instagrapi",
+    "python-telegram-bot",
+    "discord-py>=2.7.1",
+    "pydantic",
+    "pydantic-settings",
+    "python-dotenv",
+    "requests",
+    "tzdata",
+    "psycopg",
+]
